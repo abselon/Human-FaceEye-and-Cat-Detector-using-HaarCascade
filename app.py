@@ -3,6 +3,8 @@ import cv2
 import numpy as np
 import os
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Ensure there's a 'static' folder in the same directory as this script
